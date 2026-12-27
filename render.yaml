@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: parcel-recovery-desk
+    runtime: python
+    region: singapore
+    plan: free            # sleeps after 15 quiet minutes; 0.5c-512mb ($7 a month) does not sleep
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1 --no-access-log
+    healthCheckPath: /health
+    envVars:
+      - {key: PYTHON_VERSION, value: 3.12.10}
+      - {key: DATABASE_URL, fromDatabase: {name: parcel-recovery-desk-db, property: connectionString}}
+      - {key: SECRET_KEY, generateValue: true}
+      - {key: ADMIN_PASSWORD, generateValue: true}   # read it in Render: Environment
+      # AI_API_KEY: add it by hand in Render: Environment. Without it the keyword rules answer.
+      # TMS_API_KEY: optional. Without it the app makes its own sandbox key once.
+      - {key: AI_BASE_URL, value: "https://generativelanguage.googleapis.com/v1beta/openai"}
+      - {key: AI_MODELS, value: "gemini-3.5-flash-lite,gemini-3.1-flash-lite"}
+      - {key: EVAL_HOOKS, value: "1"}
+databases:
+  - name: parcel-recovery-desk-db
+    region: singapore
+    plan: free

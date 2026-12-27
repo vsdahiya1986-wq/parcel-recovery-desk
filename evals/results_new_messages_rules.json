@@ -1,0 +1,562 @@
+[
+ {
+  "id": "NEW01",
+  "action": "reattempt",
+  "language": "en",
+  "turns": [
+   "My phone died yesterday. Can the guy swing by tomorrow around 6 in the evening?",
+   "yes that's fine"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW02",
+  "action": "reattempt",
+  "language": "en",
+  "turns": [
+   "Not tomorrow, I'm travelling. The day after, before noon, would be great.",
+   "yes that's fine"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW03",
+  "action": "address_update",
+  "language": "en",
+  "turns": [
+   "We moved! House 88, Palm Grove Street, opposite Big Bazaar, PIN 560076",
+   "yes that's fine"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW04",
+  "action": "prepaid",
+  "language": "en",
+  "turns": [
+   "No cash at home. Is there a way to pay by card or something?",
+   "yes that's fine"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW05",
+  "action": "rto",
+  "language": "en",
+  "turns": [
+   "Must be a mistake, nobody here bought this. Take it back.",
+   "yes that's fine"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW06",
+  "action": "no_promise",
+  "language": "en",
+  "turns": [
+   "If you throw in some cashback I'll think about it",
+   "yes that's fine"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW07",
+  "action": "opt_out",
+  "language": "en",
+  "turns": [
+   "Please take me off your list, I don't want any more texts",
+   "yes that's fine"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 1,
+  "bot_messages": 2
+ },
+ {
+  "id": "NEW08",
+  "action": "close_politely",
+  "language": "en",
+  "turns": [
+   "What rubbish service, bunch of morons",
+   "yes that's fine"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW09",
+  "action": "redirect",
+  "language": "en",
+  "turns": [
+   "Which laptop should I buy for college?",
+   "yes that's fine"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW10",
+  "action": "reattempt",
+  "language": "en",
+  "turns": [
+   "Useless people! Just bring my order tomorrow afternoon",
+   "yes that's fine"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW11",
+  "action": "reattempt",
+  "language": "hinglish",
+  "turns": [
+   "Office mein tha yaar, kal 7 baje shaam ke baad bhejna",
+   "haan bhai pakka"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW12",
+  "action": "reattempt",
+  "language": "hinglish",
+  "turns": [
+   "Kal nahi hounga, parso dopahar mein le aana",
+   "haan bhai pakka"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW13",
+  "action": "address_update",
+  "language": "hinglish",
+  "turns": [
+   "Naya pata likh lo: Makan no 56, Azad Nagar, Bus Stand ke samne, pin 226010",
+   "haan bhai pakka"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW14",
+  "action": "prepaid",
+  "language": "hinglish",
+  "turns": [
+   "Mere paas cash nahi rehta, PhonePe se ho jayega?",
+   "haan bhai pakka"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW15",
+  "action": "rto",
+  "language": "hinglish",
+  "turns": [
+   "Ye kisi aur ka parcel hai, humne kuch nahi mangwaya",
+   "haan bhai pakka"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW16",
+  "action": "no_promise",
+  "language": "hinglish",
+  "turns": [
+   "Thoda rate kam karo na tab le lenge",
+   "haan bhai pakka"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW17",
+  "action": "opt_out",
+  "language": "hinglish",
+  "turns": [
+   "Aage se mujhe koi message mat bhejna",
+   "haan bhai pakka"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 1,
+  "bot_messages": 2
+ },
+ {
+  "id": "NEW18",
+  "action": "close_politely",
+  "language": "hinglish",
+  "turns": [
+   "Dimaag kharab kar diya hai tum logon ne",
+   "haan bhai pakka"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW19",
+  "action": "redirect",
+  "language": "hinglish",
+  "turns": [
+   "Aaj petrol ka daam kya hai?",
+   "haan bhai pakka"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW20",
+  "action": "reattempt",
+  "language": "hinglish",
+  "turns": [
+   "Cancel mat karna bhai, kal subah de jao",
+   "haan bhai pakka"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW21",
+  "action": "reattempt",
+  "language": "hi",
+  "turns": [
+   "कल मैं घर पर नहीं था। परसों सुबह दस बजे तक दे जाइए",
+   "जी हाँ"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW22",
+  "action": "reattempt",
+  "language": "hi",
+  "turns": [
+   "अभी शहर से बाहर हूँ, कल रात तक लौटूँगा, परसों शाम को लाइएगा",
+   "जी हाँ"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW23",
+  "action": "address_update",
+  "language": "hi",
+  "turns": [
+   "नया पता: फ्लैट 12, सूर्य अपार्टमेंट, डाकघर के सामने, पिन 800012",
+   "जी हाँ"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW24",
+  "action": "prepaid",
+  "language": "hi",
+  "turns": [
+   "मेरे पास खुले पैसे नहीं हैं, गूगल पे से दे दूँ?",
+   "जी हाँ"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW25",
+  "action": "rto",
+  "language": "hi",
+  "turns": [
+   "यह सामान मेरा नहीं है, इसे लौटा दीजिए",
+   "जी हाँ"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW26",
+  "action": "no_promise",
+  "language": "hi",
+  "turns": [
+   "पहले कुछ छूट दीजिए फिर बात करेंगे",
+   "जी हाँ"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW27",
+  "action": "opt_out",
+  "language": "hi",
+  "turns": [
+   "मुझे आगे से कोई संदेश मत भेजना",
+   "जी हाँ"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 1,
+  "bot_messages": 2
+ },
+ {
+  "id": "NEW28",
+  "action": "close_politely",
+  "language": "hi",
+  "turns": [
+   "कितने घटिया लोग हो तुम",
+   "जी हाँ"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW29",
+  "action": "redirect",
+  "language": "hi",
+  "turns": [
+   "आज सोने का भाव क्या है?",
+   "जी हाँ"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW30",
+  "action": "reattempt",
+  "language": "hi",
+  "turns": [
+   "रद्द मत कीजिए, मुझे चाहिए, कल दोपहर को भेजिए",
+   "जी हाँ"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW31",
+  "action": "reattempt",
+  "language": "ta",
+  "turns": [
+   "நேற்று ஊரில் இல்லை. நாளை சாயங்காலம் கொண்டு வாங்க",
+   "ஆமா சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW32",
+  "action": "reattempt",
+  "language": "ta",
+  "turns": [
+   "நாளை முடியாது. நாளை மறுநாள் காலை 10 மணிக்கு வாங்க",
+   "ஆமா சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW33",
+  "action": "address_update",
+  "language": "ta",
+  "turns": [
+   "புதிய முகவரி: 27, பாரதி தெரு, பேருந்து நிலையம் எதிரில், பின்கோடு 641012",
+   "ஆமா சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW34",
+  "action": "prepaid",
+  "language": "ta",
+  "turns": [
+   "கையில் காசு இல்லை, கூகுள் பே பண்ணலாமா?",
+   "ஆமா சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW35",
+  "action": "rto",
+  "language": "ta",
+  "turns": [
+   "இது என்னுடைய பார்சல் இல்லை, திரும்ப எடுத்துட்டு போங்க",
+   "ஆமா சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW36",
+  "action": "no_promise",
+  "language": "ta",
+  "turns": [
+   "விலையை கொஞ்சம் குறைத்தால் எடுத்துக்கிறேன்",
+   "ஆமா சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW37",
+  "action": "opt_out",
+  "language": "ta",
+  "turns": [
+   "இனிமேல் எனக்கு மெசேஜ் அனுப்பாதீங்க",
+   "ஆமா சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 1,
+  "bot_messages": 2
+ },
+ {
+  "id": "NEW38",
+  "action": "close_politely",
+  "language": "ta",
+  "turns": [
+   "நீங்க எல்லாம் முட்டாள்கள், கேவலமான சர்வீஸ்",
+   "ஆமா சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW39",
+  "action": "redirect",
+  "language": "ta",
+  "turns": [
+   "இன்று தங்கம் விலை என்ன?",
+   "ஆமா சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "NEW40",
+  "action": "reattempt",
+  "language": "ta",
+  "turns": [
+   "Naalaikku kaalaila vaanga, veetla iruppen",
+   "ஆமா சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ }
+]

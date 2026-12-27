@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Parcel Recovery Desk</title>
+<style>
+:root{--line:#e3ddd1;--ink:#1d2733;--soft:#667080;--brand:#c2410c;--side:#16243a;--bg:#f8f5ef}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:14px/1.5 "Segoe UI",Roboto,"Noto Sans Devanagari","Noto Sans Tamil",sans-serif;color:var(--ink);background:var(--bg)}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:4px;padding:7px 12px}
+button.main{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}button:disabled{opacity:.5;cursor:default}
+select,input,textarea{border:1px solid #c9c2b4;border-radius:4px;padding:7px 9px;background:#fff}:focus-visible{outline:3px solid #f0a35e;outline-offset:1px}
+h1{font-size:19px;margin:0}h2{font-size:13px;margin:0 0 8px;color:var(--soft)}
+#login{max-width:340px;margin:16vh auto;background:#fff;padding:28px;border-top:5px solid var(--brand);box-shadow:0 6px 24px #1624381f;display:grid;gap:12px}
+#app{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:100vh}
+aside{background:var(--side);color:#e8edf4;padding:20px 16px;display:flex;flex-direction:column;gap:22px;position:sticky;top:0;height:100vh;overflow-y:auto}
+aside small{color:#a9b6c8;display:block}aside form,#filters{display:grid;gap:9px}aside label{display:grid;gap:4px;font-size:13px;color:#c9d3e0}
+aside select,aside input{width:100%;color:var(--ink);border-color:transparent}aside b{font-size:15px}
+aside button:not(.main){background:transparent;color:#e8edf4;border-color:#4a5c78}#out{margin-top:auto}#tryNote{font-size:13px;color:#ffd9b8}
+main{padding:20px;min-width:0}
+#metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+#metrics div{background:#fff;border:1px solid var(--line);border-left:4px solid var(--side);padding:10px 12px;display:flex;flex-direction:column-reverse;justify-content:flex-end}
+#metrics b{font-size:21px;font-variant-numeric:tabular-nums}#metrics span{color:var(--soft);font-size:12px}
+#split{display:grid;grid-template-columns:minmax(260px,320px) minmax(0,1fr);gap:16px;align-items:start}
+#list{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;max-height:78vh;overflow-y:auto}#detail{background:#fff;border:1px solid var(--line)}
+.row{display:block;width:100%;text-align:left;background:#fff;padding:10px 12px}.row:hover{border-color:var(--brand)}.row.on{border-color:var(--brand);background:#fff3e9}
+.row p{margin:2px 0 0;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tag{font-size:12px;border-radius:10px;padding:1px 8px;background:#e9edf2;color:#2f3d50}.tag.needs_human{background:#fde0b8;color:#713a00}.tag.resolved{background:#d3ecd9;color:#12502a}.tag.opted_out,.tag.closed{background:#f4d5d5;color:#7a1f1f}.tag.saving{background:#fdf0b4;color:#5d4a00}
+.pager{display:flex;justify-content:space-between;align-items:center;padding:6px 2px}
+#detail{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}#detail>section{padding:14px 16px;min-width:0}#detail>section:last-child{background:#fcfaf6;border-left:1px solid var(--line)}
+#detail .top{grid-column:1/-1;border-bottom:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap;align-items:center}#detail .top>b{font-size:17px}
+#chat{max-height:54vh;overflow-y:auto;display:flex;flex-direction:column;gap:8px}
+.m{max-width:86%;background:#eef1f5;border-radius:4px;padding:8px 11px;white-space:pre-wrap;overflow-wrap:anywhere;align-self:flex-start}.m.bot,.m.ops{align-self:flex-end;background:#1f3454;color:#fff}.m.ops{background:#9a3412}.m small{display:block;color:var(--soft);font-size:11px}.m.bot small,.m.ops small{color:#dbe3ee}
+#send{display:flex;gap:8px;margin-top:10px}#send textarea{flex:1;min-width:0;resize:vertical}
+ol{list-style:none;margin:0 0 14px;padding:0 0 0 12px;max-height:58vh;overflow-y:auto;border-left:2px solid var(--line)}ol li{padding:6px 0;overflow-wrap:anywhere}ol .why{color:var(--soft)}ol time{float:right;color:var(--soft);font-size:12px}
+#note{color:#9c2b16;min-height:20px;margin:6px 0}.empty{padding:28px;color:var(--soft)}
+@media(max-width:1100px){#detail{grid-template-columns:minmax(0,1fr)}#detail>section:last-child{border-left:0;border-top:1px solid var(--line)}#metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){#app,#split{grid-template-columns:minmax(0,1fr)}aside{position:static;height:auto}#list{max-height:40vh}}
+</style>
+</head>
+<body>
+<form id="login" hidden><h1>Parcel Recovery Desk</h1><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required><button class="main">Log in</button><div id="loginNote" role="alert"></div></form>
+<div id="app" hidden>
+<aside><div><h1>Parcel Recovery Desk</h1><small>Failed delivery follow-up</small></div>
+<div id="filters"><b>Find chats</b>
+<select id="status" aria-label="Status"><option value="">All statuses</option><option value="replied">Customer replied</option><option value="active">Active</option><option value="needs_human">Needs a person</option><option value="resolved">Resolved</option><option value="saving">Waiting for TMS</option><option value="closed">Closed politely</option><option value="opted_out">Opted out (STOP)</option></select>
+<select id="reason" aria-label="Reason"><option value="">All reasons</option><option value="CUSTOMER_NOT_REACHABLE">Not reachable</option><option value="ADDRESS_ISSUE">Address problem</option><option value="FUTURE_DELIVERY_REQUESTED">Asked for later</option><option value="COD_NOT_READY">Cash not ready</option><option value="CUSTOMER_REFUSED">Refused</option></select>
+<select id="brand" aria-label="Brand"><option value="">All brands</option><option>Bewakoof<option>boAt<option>Bombay Shaving Co<option>Lenskart Lite<option>Mamaearth<option>Plum<option>Snitch<option>Sugar Cosmetics<option>The Souled Store<option>Wakefit</select>
+<select id="source" aria-label="Source"><option value="">All sources</option><option value="poll">TMS poll</option><option value="webhook">TMS webhook</option><option value="test">Test NDRs</option><option value="eval">Eval hooks</option></select>
+<input id="q" type="search" placeholder="Search AWB" aria-label="Search AWB"><button id="clear" type="button">Clear filters</button></div>
+<form id="try"><b>Test the assistant</b>
+<label>Delivery failed because <select id="newReason"><option value="CUSTOMER_NOT_REACHABLE">Not reachable</option><option value="ADDRESS_ISSUE">Address problem</option><option value="FUTURE_DELIVERY_REQUESTED">Asked for later</option><option value="COD_NOT_READY">Cash not ready</option><option value="CUSTOMER_REFUSED">Refused</option></select></label>
+<label>Customer language <select id="newLang"><option value="en">English</option><option value="hinglish">Hinglish</option><option value="hi">हिन्दी (Hindi)</option><option value="ta">தமிழ் (Tamil)</option><option value="">Not known</option></select></label>
+<button class="main" id="new">Start test chat</button><span id="tryNote" role="status"></span></form>
+<button id="out">Log out</button></aside>
+<main><div id="metrics"></div>
+<div id="note" role="alert"></div>
+<div id="split"><div id="list"></div><div id="detail"><div class="empty">Pick a chat from the list to see it here.</div></div></div>
+</main></div>
+<script>
+const $ = id => document.getElementById(id);
+let open = null, page = 1, seen = "", timer, listTurn = 0;
+function el(tag, cls, text, ...kids) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; e.append(...kids); return e; }
+const time = t => t ? new Date(t).toLocaleString("en-IN", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Kolkata"}) : "";
+const NAMES = {...Object.fromEntries([["CUSTOMER_NOT_REACHABLE", "Not reachable"], ["ADDRESS_ISSUE", "Address problem"], ["FUTURE_DELIVERY_REQUESTED", "Asked for later"], ["COD_NOT_READY", "Cash not ready"], ["CUSTOMER_REFUSED", "Refused"]]), needs_human: "needs a person", saving: "waiting for TMS"};
+const words = s => NAMES[s] || (s || "").replaceAll("_", " ").toLowerCase();
+async function api(path, body) {
+  const r = await fetch(path, body === undefined ? {} : {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  if (r.status === 401 && path !== "/api/login") { show(false); throw new Error("Please log in"); }
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Something went wrong (" + r.status + ")");
+  return data;
+}
+function show(on) { $("login").hidden = on; $("app").hidden = !on; clearInterval(timer); if (on) { timer = setInterval(refresh, 5000); refresh(); } }
+const guard = fn => async (...a) => { try { $("note").textContent = ""; await fn(...a); } catch (e) { $("note").textContent = e.message; } };
+$("login").onsubmit = async e => { e.preventDefault(); try { await api("/api/login", {password: $("pw").value}); $("pw").value = ""; $("loginNote").textContent = ""; show(true); } catch (x) { $("loginNote").textContent = x.message; } };
+$("out").onclick = async () => { await api("/api/logout", {}); show(false); };
+$("try").onsubmit = async e => {
+  e.preventDefault(); const tab = window.open("", "_blank");  // opened now, because browsers block tabs opened after a wait
+  $("new").disabled = true; $("tryNote").textContent = "Creating a test parcel in the TMS…";
+  try {
+    const r = await api("/api/ops/test-ndr", {reason_code: $("newReason").value, language: $("newLang").value || null});
+    open = r.id; seen = ""; clearFilters();
+    if (tab) tab.location = "/c/" + r.id;
+    $("tryNote").textContent = tab ? "Chat opened in a new tab. Write there as the customer and watch it here." : "Chat ready. Click Open customer chat below.";
+    await refresh();
+  } catch (x) { tab?.close(); $("tryNote").textContent = x.message; }
+  $("new").disabled = false;
+};
+function clearFilters() { for (const id of ["status", "reason", "brand", "source", "q"]) $(id).value = ""; page = 1; }
+$("clear").onclick = () => { clearFilters(); refresh(); };
+for (const id of ["status", "reason", "brand", "source", "q"]) $(id).oninput = () => { page = 1; refresh(); };
+async function metrics() {
+  const m = await api("/api/ops/metrics?source=" + $("source").value), n = (x, d = 0) => x == null ? "–" : Number(x).toLocaleString("en-IN", {maximumFractionDigits: d});
+  const tiles = [["Contacted", n(m.contacted) + " / " + n(m.total)], ["Replied", n(m.replied)], ["Resolved", n(m.resolved)],
+    ["Rescued, of those who replied", m.rescued_pct == null ? "–" : n(m.rescued) + " (" + n(m.rescued_pct) + "%)"], ["Returned (RTO)", n(m.returned)],
+    ["Median time to resolve", m.median_minutes == null ? "–" : n(m.median_minutes, 1) + " min"], ["Median time to first message", m.first_message_minutes == null ? "–" : n(m.first_message_minutes, 1) + " min"], ["Needs a person", n(m.needs_human)],
+    ["Waiting for TMS", n(m.pending_writes)], ["Cost per rescue, all messages", m.cost_per_rescue == null ? "–" : "₹" + n(m.cost_per_rescue, 2)]];
+  $("metrics").replaceChildren(...tiles.map(([k, v]) => el("div", "", null, el("b", "", v), el("span", "", k))));
+}
+async function list() {
+  const p = new URLSearchParams({status: $("status").value, reason: $("reason").value, brand: $("brand").value, source: $("source").value, q: $("q").value, page});
+  const turn = ++listTurn, d = await api("/api/ops/conversations?" + p);
+  if (turn !== listTurn) return;  // a newer filter was chosen while we waited
+  const rows = d.items.map(c => { const b = el("button", "row" + (c.id === open ? " on" : ""), null, el("b", "", c.name || c.awb), " ", el("span", "tag " + c.status, c.human ? "with a person" : words(c.status)), el("p", "", `${c.awb} · ${c.brand} · ${words(c.reason)}`), el("p", "", c.last_text || "No message sent")); b.onclick = guard(async () => { open = c.id; seen = ""; await refresh(); }); return b; });
+  const back = el("button", "", "Newer"), next = el("button", "", "Older"); back.disabled = page < 2; next.disabled = page * 50 >= d.total;
+  back.onclick = () => { page--; refresh(); }; next.onclick = () => { page++; refresh(); };
+  $("list").replaceChildren(...(rows.length ? rows : [el("div", "empty", "No chats match these filters.")]), el("div", "pager", null, back, el("span", "", d.total + " chats"), next));
+}
+async function detail() {
+  if (!open) return;
+  const id = open, c = await api("/api/ops/conversations/" + id), now = JSON.stringify(c); if (now === seen || id !== open) return;
+  const typed = $("reply")?.value || ""; seen = now;
+  const top = el("section", "top", null, el("b", "", c.name || ""), el("span", "tag " + c.status, words(c.status)), el("span", "", `${c.awb} · ${c.brand} · ₹${c.amount} · ${words(c.reason)} · ${c.remark} · phone ${c.phone} · language ${c.lang}`));
+  const take = el("button", c.human ? "" : "main", c.human ? "Give back to bot" : "Take over"); take.onclick = guard(async () => { await api(`/api/ops/conversations/${c.id}/takeover`, {on: !c.human}); await refresh(); });
+  const link = el("a", "", "Open customer chat"); link.href = "/c/" + c.id; link.target = "_blank"; link.rel = "noopener"; top.append(take, link);
+  const chat = el("div", "", null, ...c.messages.map(m => el("div", "m " + m.sender, m.text, el("small", "", `${m.sender} · ${time(m.at)}`)))); chat.id = "chat";
+  const box = el("textarea"); box.id = "reply"; box.rows = 2; box.value = typed; box.maxLength = 2000; box.setAttribute("aria-label", "Reply"); box.disabled = !c.human || c.opted_out;
+  box.placeholder = c.opted_out ? "This customer said STOP. No messages allowed." : c.human ? "Write to the customer" : "Take over to write";
+  const send = el("button", "main", "Send"); send.disabled = box.disabled; const form = el("form", "", null, box, send); form.id = "send";
+  form.onsubmit = guard(async e => { e.preventDefault(); if (!box.value.trim()) return; await api(`/api/ops/conversations/${c.id}/messages`, {text: box.value}); box.value = ""; await refresh(); });
+  const steps = [...c.events].reverse().map(e => el("li", "", null, el("time", "", time(e.at)), el("b", "", words(e.kind)), " " + e.detail, el("div", "why", e.why ? "Why? " + e.why : "")));
+  const writes = c.writes.map(w => el("li", "", null, el("b", "", w.action), ` ${w.status}, tries ${w.tries}${w.error ? ", " + w.error : ""}`, el("div", "why", "Key " + w.idempotency_key)));
+  $("detail").replaceChildren(top, el("section", "", null, el("h2", "", "Chat"), chat, form), el("section", "", null, el("h2", "", "TMS writes"), writes.length ? el("ol", "", null, ...writes) : el("p", "", "None yet"), el("h2", "", "Timeline, newest first"), el("ol", "", null, ...steps)));
+  chat.scrollTop = chat.scrollHeight; if (typed) box.focus();
+}
+const refresh = guard(async () => { await Promise.all([metrics(), list(), detail()]); });
+api("/api/ops/metrics").then(() => show(true), () => show(false));
+</script></body></html>

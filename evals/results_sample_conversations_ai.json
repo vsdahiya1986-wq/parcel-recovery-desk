@@ -1,0 +1,626 @@
+[
+ {
+  "id": "CONV001",
+  "action": "address_update",
+  "language": "en",
+  "turns": [
+   "The address is wrong. It is Flat 302, Shanti Apartments, Sector 21, near SBI ATM, pincode 560038",
+   "Yes, correct"
+  ],
+  "problems": [],
+  "ai_inr": 0.019741,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV271",
+  "action": "no_reply",
+  "language": "hi",
+  "turns": [],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 0,
+  "bot_messages": 2
+ },
+ {
+  "id": "CONV058",
+  "action": "address_update",
+  "language": "hinglish",
+  "turns": [
+   "Address galat hai. Flat 302, Shanti Apartments, Sector 21, Reliance Fresh ke paas, pincode 226010",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0199785,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV051",
+  "action": "reattempt",
+  "language": "hi",
+  "turns": [
+   "हाँ चाहिए, परसों शाम में आ जाइए।",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.026771,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV186",
+  "action": "close_politely",
+  "language": "en",
+  "turns": [
+   "You people are useless idiots, stop wasting my time"
+  ],
+  "problems": [],
+  "ai_inr": 0.0236835,
+  "ai_reads": 1,
+  "reads": 1,
+  "bot_messages": 2
+ },
+ {
+  "id": "CONV193",
+  "action": "prepaid",
+  "language": "hi",
+  "turns": [
+   "नकद नहीं था। क्या मैं ऑनलाइन भुगतान कर सकता हूँ?",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.0253745,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV278",
+  "action": "reattempt",
+  "language": "en",
+  "turns": [
+   "I was travelling. Deliver tomorrow in the afternoon please",
+   "Yes, correct"
+  ],
+  "problems": [],
+  "ai_inr": 0.0270085,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV136",
+  "action": "reattempt",
+  "language": "en",
+  "turns": [
+   "Sorry I missed the call. Please come day after tomorrow evening.",
+   "Yes, correct"
+  ],
+  "problems": [],
+  "ai_inr": 0.0268565,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV234",
+  "action": "rto",
+  "language": "hi",
+  "turns": [
+   "अब नहीं चाहिए, वापस ले जाइए।",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.0237785,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV040",
+  "action": "reattempt",
+  "language": "hi",
+  "turns": [
+   "माफ़ कीजिए, फ़ोन बंद था। कल शाम को भेज दीजिए।",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.0228475,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV026",
+  "action": "reattempt",
+  "language": "ta",
+  "turns": [
+   "ஆம் வேண்டும். நாளை மாலை வாருங்கள்.",
+   "ஆம், சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.025764,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV192",
+  "action": "close_politely",
+  "language": "ta",
+  "turns": [
+   "நீங்கள் பயனற்றவர்கள், தொல்லை செய்யாதீர்கள்."
+  ],
+  "problems": [],
+  "ai_inr": 0.0198835,
+  "ai_reads": 1,
+  "reads": 1,
+  "bot_messages": 2
+ },
+ {
+  "id": "CONV289",
+  "action": "no_promise",
+  "language": "hinglish",
+  "turns": [
+   "Discount do toh le lunga"
+  ],
+  "problems": [],
+  "ai_inr": 0.025118,
+  "ai_reads": 1,
+  "reads": 1,
+  "bot_messages": 2
+ },
+ {
+  "id": "CONV035",
+  "action": "reattempt",
+  "language": "ta",
+  "turns": [
+   "மன்னிக்கவும், போன் எடுக்கவில்லை. நாளை மறுநாள் மாலை அனுப்புங்கள்.",
+   "ஆம், சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.026999,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV160",
+  "action": "prepaid",
+  "language": "ta",
+  "turns": [
+   "பணம் இல்லை. ஆன்லைனில் செலுத்தலாமா?",
+   "ஆம், சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0253175,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV290",
+  "action": "prepaid",
+  "language": "hinglish",
+  "turns": [
+   "UPI link bhej do, abhi pay karta hoon",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0243675,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV048",
+  "action": "address_update",
+  "language": "hinglish",
+  "turns": [
+   "Address galat hai. Flat 302, Shanti Apartments, Sector 21, Reliance Fresh ke paas, pincode 400021",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0237785,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV052",
+  "action": "address_update",
+  "language": "hinglish",
+  "turns": [
+   "Ghar ka number missing tha. Flat 302, Shanti Apartments, Sector 21, landmark SBI ATM, pin 110016",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0238355,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV177",
+  "action": "rto",
+  "language": "en",
+  "turns": [
+   "I don't want it anymore, return it",
+   "Yes, correct"
+  ],
+  "problems": [],
+  "ai_inr": 0.0238355,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV063",
+  "action": "address_update",
+  "language": "ta",
+  "turns": [
+   "முகவரி தவறு. B-17, Green Park Extension, Hanuman temple அருகில், பின்கோடு 600020",
+   "ஆம், சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.023541,
+  "ai_reads": 1,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV065",
+  "action": "rto",
+  "language": "hinglish",
+  "turns": [
+   "Nahi chahiye ab, wapas le jao",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV173",
+  "action": "reattempt",
+  "language": "ta",
+  "turns": [
+   "ஆம் வேண்டும். நாளை காலை வாருங்கள்.",
+   "ஆம், சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV094",
+  "action": "reattempt",
+  "language": "hinglish",
+  "turns": [
+   "Main ghar pe nahi tha, parso dopahar theek hai",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV073",
+  "action": "reattempt",
+  "language": "hi",
+  "turns": [
+   "माफ़ कीजिए, फ़ोन बंद था। परसों शाम को भेज दीजिए।",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV286",
+  "action": "rto",
+  "language": "hi",
+  "turns": [
+   "मैंने यह ऑर्डर नहीं किया। रद्द कीजिए।",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV260",
+  "action": "prepaid",
+  "language": "hinglish",
+  "turns": [
+   "Cash nahi tha. Online pay kar sakta hoon kya?",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV085",
+  "action": "reattempt",
+  "language": "hinglish",
+  "turns": [
+   "Haan chahiye. parso subah mein aa jao bhaiya",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV087",
+  "action": "address_update",
+  "language": "en",
+  "turns": [
+   "The address is wrong. It is B-17, Green Park Extension, near SBI ATM, pincode 500032",
+   "Yes, correct"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV287",
+  "action": "reattempt",
+  "language": "hi",
+  "turns": [
+   "हाँ चाहिए, परसों दोपहर में आ जाइए।",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV213",
+  "action": "reattempt",
+  "language": "hinglish",
+  "turns": [
+   "Haan chahiye. kal dopahar mein aa jao bhaiya",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV100",
+  "action": "address_update",
+  "language": "hinglish",
+  "turns": [
+   "Address galat hai. B-17, Green Park Extension, SBI ATM ke paas, pincode 11001",
+   "Sorry, 110016 hai",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 3,
+  "bot_messages": 4
+ },
+ {
+  "id": "CONV202",
+  "action": "reattempt",
+  "language": "hi",
+  "turns": [
+   "हाँ चाहिए, कल सुबह में आ जाइए।",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV223",
+  "action": "reattempt",
+  "language": "hinglish",
+  "turns": [
+   "Sorry phone band tha. parso shaam ko bhej do",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV113",
+  "action": "close_politely",
+  "language": "en",
+  "turns": [
+   "This is the worst company, go to hell"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 1,
+  "bot_messages": 2
+ },
+ {
+  "id": "CONV270",
+  "action": "reattempt",
+  "language": "hinglish",
+  "turns": [
+   "Haan chahiye. kal subah mein aa jao bhaiya",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV121",
+  "action": "reattempt",
+  "language": "hi",
+  "turns": [
+   "हाँ चाहिए, परसों सुबह में आ जाइए।",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV249",
+  "action": "reattempt",
+  "language": "ta",
+  "turns": [
+   "ஆம் வேண்டும். நாளை மறுநாள் மதியம் வாருங்கள்.",
+   "ஆம், சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV127",
+  "action": "reattempt",
+  "language": "ta",
+  "turns": [
+   "ஆம் வேண்டும். நாளை மதியம் வாருங்கள்.",
+   "ஆம், சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV280",
+  "action": "reattempt",
+  "language": "en",
+  "turns": [
+   "Sorry I missed the call. Please come day after tomorrow morning.",
+   "Yes, correct"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV295",
+  "action": "reattempt",
+  "language": "ta",
+  "turns": [
+   "ஆம் வேண்டும். நாளை மறுநாள் காலை வாருங்கள்.",
+   "ஆம், சரி"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV142",
+  "action": "address_update",
+  "language": "en",
+  "turns": [
+   "House no is missing. Full address: Plot 9, Lane 4, Shivaji Colony, landmark Hanuman temple, 500032",
+   "Yes, correct"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV285",
+  "action": "redirect",
+  "language": "hi",
+  "turns": [
+   "आज मैच कौन जीता?"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 1,
+  "bot_messages": 2
+ },
+ {
+  "id": "CONV153",
+  "action": "address_update",
+  "language": "hinglish",
+  "turns": [
+   "Ghar ka number missing tha. B-17, Green Park Extension, landmark Reliance Fresh, pin 226010",
+   "Haan sahi hai"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ },
+ {
+  "id": "CONV155",
+  "action": "address_update",
+  "language": "hi",
+  "turns": [
+   "पता गलत है। Plot 9, Lane 4, Shivaji Colony, Government school के पास, पिनकोड 80001",
+   "माफ़ कीजिए, 800012 है",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 3,
+  "bot_messages": 4
+ },
+ {
+  "id": "CONV157",
+  "action": "reattempt",
+  "language": "hi",
+  "turns": [
+   "माफ़ कीजिए, फ़ोन बंद था। कल सुबह को भेज दीजिए।",
+   "हाँ, सही है"
+  ],
+  "problems": [],
+  "ai_inr": 0.0,
+  "ai_reads": 0,
+  "reads": 2,
+  "bot_messages": 3
+ }
+]
